@@ -1,0 +1,23 @@
+# TeX 编译中间产物
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# PDF 输出（不提交编译结果）
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 测试输出
+test_output/
+
+# IDE
+.vscode/
+.idea/

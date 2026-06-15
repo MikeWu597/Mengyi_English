@@ -1,0 +1,10 @@
+* text=auto
+
+# Linux 容器文件必须 LF
+Dockerfile      text eol=lf
+app.py          text eol=lf
+*.sh            text eol=lf
+
+# 字体是二进制
+*.ttf           binary
+*.otf           binary
